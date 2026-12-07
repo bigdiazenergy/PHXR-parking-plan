@@ -261,9 +261,9 @@
   .ys-grid { display: grid; grid-template-columns: minmax(0,2fr) minmax(240px,1fr); gap: 9px; }
   .ys-card { min-width: 0; padding: 9px 10px; border: 1px solid rgba(77,158,255,0.25); border-radius: 6px; background: var(--bg3); }
   .ys-title { color: var(--blue); font-size: 11px; font-weight: 800; letter-spacing: 0.5px; margin-bottom: 6px; }
-  .ys-list { color: var(--text2); font-size: 11px; line-height: 1.6; }
+  .ys-list { color: var(--text2); font-size: 11px; line-height: 1.6; overflow-wrap: anywhere; }
   .ys-list strong { color: var(--text); font-family: monospace; }
-  .ys-foot { margin-top: 8px; color: var(--text3); font-size: 10px; }
+  .ys-foot { margin-top: 8px; color: var(--text3); font-size: 10px; overflow-wrap: anywhere; }
   @media (max-width: 620px) { .ys-grid { grid-template-columns: 1fr; } .ys-hdr-meta { display: none; } }
 </style>
 </head>
@@ -308,23 +308,28 @@
 <div class="ys-section" id="yard-snapshot">
   <button class="ys-hdr" type="button" id="ys-toggle" aria-expanded="true" aria-controls="ys-body" onclick="toggleYardSnapshot()">
     <span class="ys-hdr-title">CURRENT YARD SNAPSHOT</span>
-    <span class="ys-hdr-meta">Parking lot + inbound trucks · Source 11/29/2026</span>
+    <span class="ys-hdr-meta">Parking lot + inbound trucks · Source 12/7/2026</span>
     <span class="ys-hdr-arrow" id="ys-arrow">▲</span>
   </button>
   <div class="ys-body" id="ys-body">
     <div class="ys-grid">
       <div class="ys-card"><div class="ys-title">PARKING LOT</div><div class="ys-list">
-        FedEx Ground <strong>FEDZ554941</strong>, <strong>FEDZ569184</strong> · empty<br>
-        Heartland <strong>X15674</strong> (OC200), <strong>X16788</strong> (OC008), <strong>X15178</strong> (OC220) · empty<br>
-        TOTAL <strong>003593</strong> (IC003), <strong>101691</strong> (MC818), <strong>403183</strong> (MC494), <strong>832069</strong> (MC491), <strong>171321</strong> (MC882) · empty<br>
-        <strong>706565</strong> · dunnage &nbsp;|&nbsp; PPR pallet trailer <strong>53905</strong> · empty
+        FedEx Ground <strong>FEDZ564756</strong> · empty<br>
+        Heartland <strong>X15178</strong> (OC008), <strong>X16788</strong>, <strong>X16434</strong> (OC200) · empty<br>
+        TOTAL <strong>180960</strong> (MC487), <strong>003188</strong> (MC813) · empty<br>
+        American Eagle <strong>709308</strong>, Chevy <strong>706818</strong>, Sweetwater <strong>706827</strong>, GXO <strong>706820</strong>, Walmart <strong>707243</strong> and <strong>707238</strong> · empty<br>
+        <strong>706819</strong> · dunnage &nbsp;|&nbsp; PPR pallet trailer <strong>15153</strong> · 50% full<br>
+        AZ Freight <strong>707228</strong> · outbound 42 · bulk loaded<br>
+        FedEx Ground <strong>FEDZ562513</strong> · outbound freight 19% · NL93 · staged by generator
       </div></div>
       <div class="ys-card"><div class="ys-title">INBOUND TRUCKS</div><div class="ys-list">
-        <strong>MC478</strong> · TOTAL <strong>85495</strong> · inbound<br>
-        <strong>MC847</strong> · TOTAL <strong>911792</strong> · inbound
+        <strong>IC003</strong> · TOTAL <strong>501974</strong> · no ETA updates<br>
+        <strong>TX414</strong> · TOTAL <strong>302011</strong> · no ETA updates<br>
+        <strong>MC847</strong> · TOTAL <strong>705141</strong> · inbound<br>
+        <strong>TX809</strong> · TOTAL <strong>176188</strong> · inbound
       </div></div>
     </div>
-    <div class="ys-foot">Source communication dated 11/29/2026. Vessel-consignment numbers intentionally omitted.</div>
+    <div class="ys-foot">Source communication dated 12/7/2026. Vessel-consignment numbers intentionally omitted.</div>
   </div>
 </div>
 
@@ -335,7 +340,7 @@
     <div class="shift-sub">Tue – Sat &nbsp;|&nbsp; DURING A.M. OPS &nbsp;·&nbsp; Updated 8/19/26</div>
   </div>
   <div class="alert"><strong>⚠️ IMPORTANT</strong> If your trailer doesn't appear on this plan, go to the yard and drop it. Park tractor in designated tractor parking. Questions → ask yard director.</div>
-  <div class="alert alert-info"><strong>YARD SNAPSHOT — Source 11/29/2026</strong> Parking-lot inventory and inbound trucks are shown in the shared panel above.</div>
+  <div class="alert alert-info"><strong>YARD SNAPSHOT — Source 12/7/2026</strong> Parking-lot inventory and inbound trucks are shown in the shared panel above.</div>
 
   <div class="legend">
     <div class="legend-item"><div class="legend-dot dot-trailer"></div>Trailer</div>
@@ -412,14 +417,14 @@
   <div class="alert alert-info" style="border-radius:0;margin-bottom:0;font-size:11px;"><strong>🚛 HWT Equipment:</strong> Str. trucks (no trailer) · Tractor + pup sets (truck# · trailer#) · Doors actively loaded/offloaded per wave. Operational need may use additional doors.</div>
   <div class="door-list">
     <div class="door-row"><div class="door-label">Dr 19S</div><div class="door-content"><div><span class="badge badge-gray">Str. Truck</span> <span class="badge badge-gray">Str. Truck</span></div><div class="door-note">HWT Overflow Area C</div></div></div>
-    <div class="door-row highlight"><div class="door-label">Dr 20N</div><div class="door-content"><span class="badge badge-gray">Str. Truck</span> <span class="asset-num">403285</span><div class="door-note">Current setup · Updated 11/24/26</div></div></div>
+    <div class="door-row highlight"><div class="door-label">Dr 20N</div><div class="door-content"><span class="badge badge-red">OOS</span> <span class="asset-num">403285</span><div class="door-warn">Performance Maintenance repairs · Water pump ordered 12/4</div></div></div>
     <div class="door-row highlight"><div class="door-label">Dr 20S</div><div class="door-content"><span class="badge badge-gray">Str. Truck</span> <span class="asset-num">403641</span><div class="door-note">Returned to service · Not listed on 11/30 OOS report</div></div></div>
     <div class="door-row highlight"><div class="door-label">Dr 21N</div><div class="door-content"><div><span class="badge badge-gray">Str. Truck</span> <span class="asset-num">402721</span></div><div><span class="badge badge-red">OOS Spare</span> <span class="asset-num">403286</span></div><div class="door-warn">Replacement spare required · Awaiting parts · Updated 12/2/26</div></div></div>
     <div class="door-row empty-row"><div class="door-label">Dr 21S</div><div class="door-content"><span class="badge badge-gray">No assignment listed</span><div class="door-note">11/24 setup</div></div></div>
     <div class="door-row restricted"><div class="door-label">Dr 22N–23N</div><div class="door-content"><span class="no-park">Generator — NO PARKING</span><div class="door-note">Stopping OK — driver must stay with truck</div></div></div>
     <div class="door-row"><div class="door-label">Dr 23S</div><div class="door-content"><div><span class="badge badge-gray">Str. Truck</span> <span class="badge badge-gray">Str. Truck</span></div><div class="door-warn">⚠️ Leave space from Dr 24N — trailer staging safety &nbsp;·&nbsp; HWT Overflow Area C</div></div></div>
     <div class="door-row highlight"><div class="door-label">Dr 24N</div><div class="door-content"><span class="badge badge-gray">Str. Truck</span> <span class="asset-num">402859</span><div class="door-note">Current setup · Updated 11/24/26</div></div></div>
-    <div class="door-row highlight"><div class="door-label">Dr 24S</div><div class="door-content"><span class="badge badge-blue">Tractor</span> <span class="asset-num">306226</span> · trailer <span class="asset-num">710341</span><div class="door-note">Returned to service · Removed from 12/2 OOS report</div></div></div>
+    <div class="door-row highlight"><div class="door-label">Dr 24S</div><div class="door-content"><span class="badge badge-red">OOS Tractor</span> <span class="asset-num">306226</span> · trailer <span class="asset-num">710341</span><div class="door-warn">No heat out of vents · Replacement tractor required</div></div></div>
     <div class="door-row"><div class="door-label">Dr 25N</div><div class="door-content"><span class="badge badge-gray">Str. Truck</span> <span class="asset-num">403022</span><div class="door-note">Current remaining assignment</div></div></div>
     <div class="door-row"><div class="door-label">Dr 25S</div><div class="door-content"><span class="badge badge-gray">MT Trailer</span> <span class="asset-num">709308</span></div></div>
     <div class="door-row highlight"><div class="door-label">Dr 26</div><div class="door-content"><span class="badge badge-orange">Tractor+Pup</span> <span class="asset-num">306375 · 710342</span><div class="door-note">Current setup · Updated 11/24/26</div></div></div>
@@ -453,7 +458,7 @@
     <tr><td>911</td><td class="mono">305753</td><td class="mono">710373</td><td>Dr 21N</td><td>1st · RAMP</td></tr>
     <tr><td>912</td><td class="mono">305201</td><td class="mono">709553</td><td>Dr 21S</td><td>3rd · DROP LOT</td></tr>
     <tr><td>914</td><td class="mono">304925</td><td class="mono">710378</td><td>Dr 24S</td><td>2nd · RAMP</td></tr>
-    <tr><td>920</td><td class="mono">304923</td><td class="mono">709228</td><td>Dr 20N</td><td>2nd · RAMP</td></tr>
+    <tr><td>920</td><td class="mono" style="color:var(--red);font-weight:700;">304923 OOS</td><td class="mono">709228</td><td>Dr 20N</td><td>2nd · REPLACE TRACTOR</td></tr>
     <tr><td>925</td><td class="mono">304928</td><td class="mono">712377</td><td>Dr 21N</td><td>2nd · DROP LOT</td></tr>
     <tr><td>930</td><td class="mono" style="color:var(--red);font-weight:700;">403286 OOS</td><td class="mono">—</td><td>Dr 21N</td><td>REPLACE SPARE · RAMP</td></tr>
     <tr><td>931</td><td class="mono">402446</td><td class="mono">—</td><td>Dr 24N</td><td>1st · RAMP</td></tr>
@@ -519,7 +524,7 @@
     <div class="info-card">
       <div class="info-card-title">🚛 Spares</div>
       <div class="spare-group"><div class="spare-group-label">Tractors</div>
-        <div class="spare-item" style="color:var(--red);">301513 OOS</div><div class="spare-item">303771 <span class="tag">(T)</span></div>
+        <div class="spare-item">301513</div><div class="spare-item">303771 <span class="tag">(T)</span></div>
         <div class="spare-item">304703 <span class="tag">(T)</span></div>
       </div>
       <div class="spare-group"><div class="spare-group-label">Str. Trucks</div>
@@ -642,7 +647,7 @@
     <div class="door-row"><div class="door-label">Dr 23S</div><div class="door-content"><div><span class="badge badge-gray">Str. Truck</span> <span class="badge badge-gray">Str. Truck</span></div><div class="door-warn">⚠️ Leave space away from Dr 24N — trailer staging safety &nbsp;·&nbsp; HWT Overflow Area C</div></div></div>
     <div class="door-row"><div class="door-label">Dr 24N</div><div class="door-content"><span class="badge badge-green">Ground Trailer</span><div class="door-note">Leave clearance — trailer staging safety</div></div></div>
     <div class="door-row empty-row"><div class="door-label">Dr 24S</div><div class="door-content"><span class="badge badge-gray">Empty</span></div></div>
-    <div class="door-row"><div class="door-label">Dr 25N</div><div class="door-content"><div><span class="badge badge-blue">RT 905</span> <span class="asset-num">402859</span> <span class="wave-tag">2nd · RAMP</span></div><div><span class="badge badge-blue">RT 908</span> <span class="asset-num">403022</span> <span class="wave-tag">3rd · RAMP</span></div><div><span class="badge badge-blue">RT 937</span> <span class="asset-num">306226 · 710341</span> <span class="wave-tag">1st · RAMP · Returned to service</span></div></div></div>
+    <div class="door-row"><div class="door-label">Dr 25N</div><div class="door-content"><div><span class="badge badge-blue">RT 905</span> <span class="asset-num">402859</span> <span class="wave-tag">2nd · RAMP</span></div><div><span class="badge badge-blue">RT 908</span> <span class="asset-num">403022</span> <span class="wave-tag">3rd · RAMP</span></div><div><span class="badge badge-blue">RT 937</span> <span class="asset-num">306226 · 710341</span> <span class="badge badge-red">OOS tractor</span></div></div></div>
     <div class="door-row"><div class="door-label">Dr 25S</div><div class="door-content"><div><span class="badge badge-blue">RT 903</span> <span class="asset-num">305414 · 708299</span></div><div class="wave-tag">2nd Wave · RAMP</div></div></div>
     <div class="door-row"><div class="door-label">Dr 26</div><div class="door-content"><div><span class="badge badge-blue">RT 936</span> <span class="asset-num">306375 · 710342</span></div><div class="wave-tag">1st Wave · RAMP</div></div></div>
     <div class="door-row"><div class="door-label">Dr 26S</div><div class="door-content"><div><span class="badge badge-gray">Str. Truck</span> <span class="badge badge-gray">Str. Truck</span></div><div class="door-note">HWT Overflow Area C</div></div></div>
@@ -681,7 +686,7 @@
     <tr><td>911</td><td class="mono">305753</td><td class="mono">710373</td><td>Dr 21S</td><td>2nd · RAMP</td></tr>
     <tr><td>912</td><td class="mono">305201</td><td class="mono">709553</td><td>Dr 21S</td><td>3rd · DROP LOT</td></tr>
     <tr><td>914</td><td class="mono">304925</td><td class="mono">710378</td><td>Dr 24S</td><td>2nd · RAMP</td></tr>
-    <tr><td>920</td><td class="mono">304923</td><td class="mono">709228</td><td>Dr 20N</td><td>2nd · RAMP</td></tr>
+    <tr><td>920</td><td class="mono" style="color:var(--red);font-weight:700;">304923 OOS</td><td class="mono">709228</td><td>Dr 20N</td><td>2nd · REPLACE TRACTOR</td></tr>
     <tr><td>925</td><td class="mono">304928</td><td class="mono">712377</td><td>Dr 21N</td><td>2nd · DROP LOT</td></tr>
     <tr><td>930</td><td class="mono" style="color:var(--red);font-weight:700;">403286 OOS</td><td class="mono">—</td><td>INSIDE</td><td>REPLACE · RAMP</td></tr>
     <tr><td>931</td><td class="mono">402446</td><td class="mono">—</td><td>Dr 24N</td><td>1st · RAMP</td></tr>
@@ -707,17 +712,21 @@
     <tr><td>Hansel Cedillos</td><td class="emp-num">655184</td><td class="unit-num">306224</td><td class="start-time">1945</td></tr>
   </table>
 
-  <div class="section-head">🔴 Out of Service (OOS) — PHXRT &nbsp;<span style="font-weight:400;font-size:10px;opacity:0.7;">Official daily report · Updated: 12/2/26</span></div>
+  <div class="section-head">🔴 Out of Service (OOS) — PHXRT &nbsp;<span style="font-weight:400;font-size:10px;opacity:0.7;">Official daily report · Updated: 12/7/26</span></div>
   <table class="oos-table">
     <tr><th>Asset #</th><th>Work Order</th><th>Tech</th><th>Removed</th><th>OOS Reason</th><th>Days</th><th>Actions / Notes</th></tr>
-    <tr><td class="oos-unit">709471</td><td>G12820482</td><td>5156272</td><td>9/16/26</td><td>Accident damage — curtain side ripped off</td><td>77</td><td>With body shop 11/25; still waiting on parts · Vendor: SW Collision</td></tr>
-    <tr><td class="oos-unit">707154</td><td>G12981980</td><td>5156272</td><td>10/13/26</td><td>Accident damage — roof</td><td>50</td><td>Estimate submitted 10/1; approved 11/15 · Vendor: SW Collision</td></tr>
-    <tr><td class="oos-unit">704710</td><td>G13076881</td><td>5156272</td><td>10/20/26</td><td>Rear door folded in half, accident damage</td><td>43</td><td>At body shop; approved 10/22 · Vendor: SW Collision</td></tr>
-    <tr><td class="oos-unit">301513</td><td>G13257329</td><td>5156272</td><td>11/10/26</td><td>Truck stalls when cold</td><td>22</td><td>At dealer awaiting estimate; dealer contacted 11/24 · Vendor: Freightliner</td></tr>
-    <tr><td class="oos-unit">305215</td><td>G13316475</td><td>868801</td><td>11/16/26</td><td>One Box rear attachment broken</td><td>16</td><td>Attachment re-secured; rear air-leak concern remains</td></tr>
-    <tr><td class="oos-unit">403286</td><td>G13411248</td><td>4543361</td><td>11/24/26</td><td>VIR — heater not hot</td><td>8</td><td>Awaiting parts</td></tr>
-    <tr><td class="oos-unit">305973</td><td>G13062148</td><td>868801</td><td>11/30/26</td><td>Performance Maintenance — multiple PMs</td><td>2</td><td>Mid-PM; DPFs on order</td></tr>
-    <tr><td class="oos-unit">706828</td><td>G13497029</td><td>4543361</td><td>12/1/26</td><td>Performance Maintenance</td><td>1</td><td>PM complete; additional repairs remain</td></tr>
+    <tr><td class="oos-unit">709471</td><td>—</td><td>5156272</td><td>9/16/26</td><td>Accident damage — curtain side ripped off</td><td>82</td><td>With body shop 11/25; still waiting on parts · Vendor: SW Collision</td></tr>
+    <tr><td class="oos-unit">707154</td><td>—</td><td>5156272</td><td>10/13/26</td><td>Accident damage — roof</td><td>55</td><td>Estimate submitted; approved 11/15 · Vendor: SW Collision</td></tr>
+    <tr><td class="oos-unit">704710</td><td>—</td><td>5156272</td><td>10/20/26</td><td>Rear door folded in half, accident damage</td><td>48</td><td>Body shop · Vendor: SW Collision</td></tr>
+    <tr><td class="oos-unit">709553</td><td>—</td><td>5156272</td><td>11/6/26</td><td>Liftgate switch and pump assembly</td><td>31</td><td>Parts ordered 11/6</td></tr>
+    <tr><td class="oos-unit">403286</td><td>—</td><td>4543361</td><td>11/24/26</td><td>VIR — liftgate leaks down</td><td>13</td><td>Left ram replaced; right cylinder ordered 11/24</td></tr>
+    <tr><td class="oos-unit">305973</td><td>—</td><td>868801</td><td>11/30/26</td><td>Performance Maintenance — multiple PMs; needs a One Box</td><td>7</td><td>Mid-PM; DPFs on order; temp sensor rounded off</td></tr>
+    <tr><td class="oos-unit">705220</td><td>—</td><td>4543361</td><td>11/30/26</td><td>PM repairs — suspension worn</td><td>7</td><td>PM complete; suspension issue approved for send-out · Vendor: TEC Equipment</td></tr>
+    <tr><td class="oos-unit">302633</td><td>—</td><td>5156272</td><td>12/2/26</td><td>No start</td><td>5</td><td>Truck started; starter relay and switch ordered 12/2</td></tr>
+    <tr><td class="oos-unit">306226</td><td>—</td><td>868801</td><td>12/2/26</td><td>No heat out of vents</td><td>5</td><td>Mid diagnosis; possible clogged heater core · 12/6</td></tr>
+    <tr><td class="oos-unit">304923</td><td>—</td><td>868801</td><td>12/3/26</td><td>CEL on; returning to dealer with recurring codes</td><td>4</td><td>Accelerator-pedal codes; dealer pickup requested · Vendor: FTL</td></tr>
+    <tr><td class="oos-unit">403285</td><td>—</td><td>4543361</td><td>12/4/26</td><td>Performance Maintenance — repairs</td><td>3</td><td>PM complete; water pump ordered 12/4</td></tr>
+    <tr><td class="oos-unit">304926</td><td>—</td><td>5156272</td><td>12/7/26</td><td>Performance Maintenance and repairs</td><td>0</td><td>PM complete; repairing air leaks</td></tr>
   </table>
 
   <div class="section-head">🚚 Rental Trucks — Penske / FedEx Asset Cross-Reference &nbsp;<span style="font-weight:400;font-size:10px;opacity:0.7;">Reference list · OOS cleared by 11/30 official report</span></div>
@@ -739,7 +748,7 @@
   <div class="door-list" style="border-radius:0 0 6px 6px;">
     <div class="door-row"><div class="door-label">Row 1</div><div class="door-content"><span class="asset-num">302401 &nbsp;·&nbsp; 303771 &nbsp;·&nbsp; 305216</span></div></div>
     <div class="door-row"><div class="door-label">Row 2</div><div class="door-content"><span class="asset-num">304925 &nbsp;·&nbsp; 302634 &nbsp;·&nbsp; 304703 &nbsp;·&nbsp; 304924</span></div></div>
-    <div class="door-row"><div class="door-label">Row 3</div><div class="door-content"><span class="asset-num">302401 &nbsp;·&nbsp; 304928 &nbsp;·&nbsp; 304923</span><div class="door-warn">305215 is OOS · 304923 returned to service 12/1/26</div></div></div>
+    <div class="door-row"><div class="door-label">Row 3</div><div class="door-content"><span class="asset-num">302401 &nbsp;·&nbsp; 304928 &nbsp;·&nbsp; 304923</span><div class="door-warn">304923 is OOS · 305215 returned to service by 12/7/26</div></div></div>
     <div class="door-row"><div class="door-label">Row 4</div><div class="door-content"><span class="asset-num">305201 &nbsp;·&nbsp; 305200</span></div></div>
   </div>
 
@@ -793,14 +802,14 @@
     <div class="section-head">📍 Lower Dock — Dr 19S–26S &nbsp;<span style="font-weight:400;font-size:11px;opacity:0.8;">⏱ HWT staging ~Midnight–9am</span></div>
     <div class="door-list">
       <div class="door-row"><div class="door-label">Dr 19S</div><div class="door-content"><div><span class="badge badge-gray">Str. Truck</span> <span class="badge badge-gray">Str. Truck</span></div><div class="door-note">HWT Overflow Area C</div></div></div>
-      <div class="door-row highlight"><div class="door-label">Dr 20N</div><div class="door-content"><span class="badge badge-gray">Str. Truck</span> <span class="asset-num">403285</span><div class="door-note">Current setup · Updated 11/24/26</div></div></div>
+      <div class="door-row highlight"><div class="door-label">Dr 20N</div><div class="door-content"><span class="badge badge-red">OOS</span> <span class="asset-num">403285</span><div class="door-warn">Performance Maintenance repairs · Water pump ordered 12/4</div></div></div>
       <div class="door-row highlight"><div class="door-label">Dr 20S</div><div class="door-content"><span class="badge badge-gray">Str. Truck</span> <span class="asset-num">403641</span><div class="door-note">Returned to service · Not listed on 11/30 OOS report</div></div></div>
       <div class="door-row highlight"><div class="door-label">Dr 21N</div><div class="door-content"><div><span class="badge badge-gray">Str. Truck</span> <span class="asset-num">402721</span></div><div><span class="badge badge-red">OOS Spare</span> <span class="asset-num">403286</span></div><div class="door-warn">Replacement spare required · Awaiting parts · Updated 12/2/26</div></div></div>
       <div class="door-row empty-row"><div class="door-label">Dr 21S</div><div class="door-content"><span class="badge badge-gray">No assignment listed</span><div class="door-note">11/24 setup</div></div></div>
       <div class="door-row restricted"><div class="door-label">Dr 22N–23N</div><div class="door-content"><span class="no-park">Generator — NO PARKING</span><div class="door-note">Stopping OK — driver must stay with truck</div></div></div>
       <div class="door-row"><div class="door-label">Dr 23S</div><div class="door-content"><div><span class="badge badge-gray">Str. Truck</span> <span class="badge badge-gray">Str. Truck</span></div><div class="door-warn">⚠️ Leave space from Dr 24N &nbsp;·&nbsp; HWT Overflow Area C</div></div></div>
       <div class="door-row highlight"><div class="door-label">Dr 24N</div><div class="door-content"><span class="badge badge-gray">Str. Truck</span> <span class="asset-num">402859</span><div class="door-note">Current setup · Updated 11/24/26</div></div></div>
-      <div class="door-row highlight"><div class="door-label">Dr 24S</div><div class="door-content"><span class="badge badge-blue">Tractor</span> <span class="asset-num">306226</span> · trailer <span class="asset-num">710341</span><div class="door-note">Returned to service · Removed from 12/2 OOS report</div></div></div>
+      <div class="door-row highlight"><div class="door-label">Dr 24S</div><div class="door-content"><span class="badge badge-red">OOS Tractor</span> <span class="asset-num">306226</span> · trailer <span class="asset-num">710341</span><div class="door-warn">No heat out of vents · Replacement tractor required</div></div></div>
       <div class="door-row"><div class="door-label">Dr 25N</div><div class="door-content"><span class="badge badge-gray">Str. Truck</span> <span class="asset-num">403022</span><div class="door-note">Current remaining assignment</div></div></div>
       <div class="door-row"><div class="door-label">Dr 25S</div><div class="door-content"><div><span class="badge badge-blue">RT 903</span> <span class="badge badge-orange">Tractor+Pup</span> <span class="asset-num">305414 · 708299(32)</span></div><div class="wave-tag">2nd · RAMP</div></div></div>
       <div class="door-row highlight"><div class="door-label">Dr 26</div><div class="door-content"><span class="badge badge-orange">Tractor+Pup</span> <span class="asset-num">306375 · 710342</span><div class="door-note">Current setup · Updated 11/24/26</div></div></div>
@@ -833,7 +842,7 @@
 
   <!-- AM→PM -->
   <div id="tr-am" style="display:none;">
-    <div class="alert alert-info"><strong>AM → PM Current Yard Situation</strong><br>Parking-lot and inbound-truck snapshot sourced 11/29/2026. Dock assignments remain operational setup records unless separately dated.</div>
+    <div class="alert alert-info"><strong>AM → PM Current Yard Situation</strong><br>Parking-lot and inbound-truck snapshot sourced 12/7/2026. Dock assignments remain operational setup records unless separately dated.</div>
 
     <div class="section-head">⏱️ On Deck</div>
     <div class="door-list">
@@ -845,12 +854,15 @@
 
     <div class="droplot-card">
       <div class="droplot-title">🅿️ Parking Lot — Empty Trailers
-        <div class="droplot-sub">AM → PM handoff · Source: 11/29/2026</div>
+        <div class="droplot-sub">AM → PM handoff · Source: 12/7/2026</div>
       </div>
-      <div class="droplot-row"><span class="droplot-label" style="color:var(--blue);">FedEx Ground</span><span class="droplot-val"><span class="asset-num">FEDZ554941</span> empty &nbsp; <span class="asset-num">FEDZ569184</span> empty</span></div>
-      <div class="droplot-row"><span class="droplot-label" style="color:var(--yellow);">Heartland</span><span class="droplot-val"><span class="asset-num">X15674</span> empty (OC200) &nbsp; <span class="asset-num">X16788</span> empty (OC008) &nbsp; <span class="asset-num">X15178</span> empty (OC220)</span></div>
-      <div class="droplot-row"><span class="droplot-label" style="color:var(--teal);">TOTAL</span><span class="droplot-val"><span class="asset-num">003593</span> (IC003) &nbsp; <span class="asset-num">101691</span> (MC818) &nbsp; <span class="asset-num">403183</span> (MC494) &nbsp; <span class="asset-num">832069</span> (MC491) &nbsp; <span class="asset-num">171321</span> (MC882) · empty</span></div>
-      <div class="droplot-row"><span class="droplot-label">Materials</span><span class="droplot-val"><span class="asset-num">706565</span> dunnage &nbsp; PPR <span class="asset-num">53905</span> empty</span></div>
+      <div class="droplot-row"><span class="droplot-label" style="color:var(--blue);">FedEx Ground</span><span class="droplot-val"><span class="asset-num">FEDZ564756</span> empty</span></div>
+      <div class="droplot-row"><span class="droplot-label" style="color:var(--yellow);">Heartland</span><span class="droplot-val"><span class="asset-num">X15178</span> empty (OC008) &nbsp; <span class="asset-num">X16788</span> empty &nbsp; <span class="asset-num">X16434</span> empty (OC200)</span></div>
+      <div class="droplot-row"><span class="droplot-label" style="color:var(--teal);">TOTAL</span><span class="droplot-val"><span class="asset-num">180960</span> (MC487) &nbsp; <span class="asset-num">003188</span> (MC813) · empty</span></div>
+      <div class="droplot-row"><span class="droplot-label">Contract / FedEx</span><span class="droplot-val">American Eagle <span class="asset-num">709308</span> · Chevy <span class="asset-num">706818</span> · Sweetwater <span class="asset-num">706827</span> · GXO <span class="asset-num">706820</span> · Walmart <span class="asset-num">707243</span>, <span class="asset-num">707238</span> · empty</span></div>
+      <div class="droplot-row"><span class="droplot-label">Materials</span><span class="droplot-val"><span class="asset-num">706819</span> dunnage &nbsp; PPR <span class="asset-num">15153</span> 50% full</span></div>
+      <div class="droplot-row"><span class="droplot-label">AZ Freight</span><span class="droplot-val"><span class="asset-num">707228</span> · outbound 42 · bulk loaded</span></div>
+      <div class="droplot-row"><span class="droplot-label">Outbound</span><span class="droplot-val">Ground <span class="asset-num">FEDZ562513</span> · 19% · NL93 · generator</span></div>
       <div class="droplot-note">📋 Current parking-lot inventory for the AM → PM handoff</div>
     </div>
 
@@ -870,8 +882,10 @@
 
     <div class="section-head">📥 Inbound Trucks</div>
     <div class="door-list">
-      <div class="door-row"><div class="door-label">MC478</div><div class="door-content"><span class="badge badge-teal">TOTAL</span> <span class="asset-num">85495</span><div class="door-note">Inbound · Source 11/29/2026</div></div></div>
-      <div class="door-row"><div class="door-label">MC847</div><div class="door-content"><span class="badge badge-teal">TOTAL</span> <span class="asset-num">911792</span><div class="door-note">Inbound · Source 11/29/2026</div></div></div>
+      <div class="door-row"><div class="door-label">IC003</div><div class="door-content"><span class="badge badge-teal">TOTAL</span> <span class="asset-num">501974</span><div class="door-note">No ETA updates · Source 12/7/2026</div></div></div>
+      <div class="door-row"><div class="door-label">TX414</div><div class="door-content"><span class="badge badge-teal">TOTAL</span> <span class="asset-num">302011</span><div class="door-note">No ETA updates · Source 12/7/2026</div></div></div>
+      <div class="door-row"><div class="door-label">MC847</div><div class="door-content"><span class="badge badge-teal">TOTAL</span> <span class="asset-num">705141</span><div class="door-note">Inbound · Source 12/7/2026</div></div></div>
+      <div class="door-row"><div class="door-label">TX809</div><div class="door-content"><span class="badge badge-teal">TOTAL</span> <span class="asset-num">176188</span><div class="door-note">Inbound · Source 12/7/2026</div></div></div>
     </div>
     <button class="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">⬆ Back to Top</button>
   </div><!-- end tr-am -->
@@ -1017,12 +1031,32 @@ function showTr(t) {
 }
 
 const DB=[
-  {s:'all',d:'Parking Lot',a:'FedEx Ground FEDZ554941 · FEDZ569184 · Empty',n:'Source 11/29/2026'},
-  {s:'all',d:'Parking Lot',a:'Heartland X15674 (OC200) · X16788 (OC008) · X15178 (OC220) · Empty',n:'Source 11/29/2026'},
-  {s:'all',d:'Parking Lot',a:'TOTAL 003593 (IC003) · 101691 (MC818) · 403183 (MC494) · 832069 (MC491) · 171321 (MC882) · Empty',n:'Source 11/29/2026'},
-  {s:'all',d:'Parking Lot',a:'706565 · Dunnage | PPR pallet trailer 53905 · Empty',n:'Source 11/29/2026'},
-  {s:'all',d:'Inbound Truck MC478',a:'TOTAL 85495 · Inbound',n:'Source 11/29/2026 · Vessel cons omitted'},
-  {s:'all',d:'Inbound Truck MC847',a:'TOTAL 911792 · Inbound',n:'Source 11/29/2026 · Vessel cons omitted'},
+  {s:'all',d:'Parking Lot',a:'FedEx Ground FEDZ564756 · Empty',n:'Source 12/7/2026'},
+  {s:'all',d:'Parking Lot',a:'Heartland X15178 (OC008) · X16788 · X16434 (OC200) · Empty',n:'Source 12/7/2026'},
+  {s:'all',d:'Parking Lot',a:'TOTAL 180960 (MC487) · 003188 (MC813) · Empty',n:'Source 12/7/2026'},
+  {s:'all',d:'Parking Lot',a:'American Eagle 709308 · Chevy 706818 · Sweetwater 706827 · GXO 706820 · Walmart 707243 · 707238 · Empty',n:'Source 12/7/2026'},
+  {s:'all',d:'Parking Lot',a:'706819 · Dunnage | PPR pallet trailer 15153 · 50% full | Ground FEDZ562513 · Outbound freight 19% · NL93',n:'Source 12/7/2026'},
+  {s:'all',d:'Inbound Truck IC003',a:'TOTAL 501974 · No ETA updates',n:'Source 12/7/2026 · Vessel cons omitted'},
+  {s:'all',d:'Inbound Truck TX414',a:'TOTAL 302011 · No ETA updates',n:'Source 12/7/2026 · Vessel cons omitted'},
+  {s:'all',d:'Inbound Truck MC847',a:'TOTAL 705141 · Inbound',n:'Source 12/7/2026 · Vessel cons omitted'},
+  {s:'all',d:'Inbound Truck TX809',a:'TOTAL 176188 · Inbound',n:'Source 12/7/2026 · Vessel cons omitted'},
+  {s:'all',d:'Trailer Audit 12/7',a:'402941 · Customer Service · MT',n:'Current audit'},
+  {s:'all',d:'Trailer Audit 12/7',a:'402519 · Customer Service · MT',n:'Current audit'},
+  {s:'all',d:'Trailer Audit 12/7',a:'403283 · Customer Service · MT',n:'Current audit'},
+  {s:'all',d:'Trailer Audit 12/7',a:'401549 · Customer Service · MT',n:'Current audit'},
+  {s:'all',d:'Trailer Audit 12/7',a:'402446 · Customer Service · MT',n:'Current audit'},
+  {s:'all',d:'Trailer Audit 12/7',a:'Heartland X15178 · 5N · MT | X16788 · 5S · MT | X16434 · 6N · MT',n:'Current audit'},
+  {s:'all',d:'Trailer Audit 12/7',a:'PPR 15153 · 7N · MT · pallets | 706819 · 7S · MT · dunnage',n:'Current audit'},
+  {s:'all',d:'Trailer Audit 12/7',a:'TOTAL 180960 · 8N · MT | 707243 · 8S · MT',n:'Current audit'},
+  {s:'all',d:'Trailer Audit 12/7',a:'706820 · 9N · MT | 709308 · 9S · MT',n:'Current audit'},
+  {s:'all',d:'Trailer Audit 12/7',a:'706818 · 10N · MT | 712052 · 10S · MT',n:'Current audit'},
+  {s:'all',d:'Trailer Audit 12/7',a:'707238 · Hybrid spot between 10S and 11N · MT',n:'Current audit'},
+  {s:'all',d:'Trailer Audit 12/7',a:'707228 · 11S · FRT · bulk loaded',n:'Outbound 42 · AZ Freight'},
+  {s:'all',d:'Trailer Audit 12/7',a:'FEDZ564756 · 12N · MT | 706827 · 13N · MT | 712050 · 14N · MT',n:'Current audit'},
+  {s:'all',d:'Trailer Audit 12/7',a:'712051 · 17N · MT | 402583 · 19S · MT',n:'Current audit'},
+  {s:'all',d:'Trailer Audit 12/7',a:'FEDZ562513 · Generator · outbound FRT · bulk loaded | 403060 · Generator · MT',n:'Current audit · NL93'},
+  {s:'all',d:'Trailer Audit 12/7',a:'401667 · 26S · MT | 403020 · 26S · MT',n:'Current audit'},
+  {s:'all',d:'Trailer Audit 12/7',a:'403286 · VMX · MT · OOS | 403285 · VMX · MT · OOS',n:'Current audit'},
   {s:'am',d:'Dr 1',a:'Empty',n:''},
   {s:'am',d:'Dr 2N',a:'Empty',n:''},
   {s:'am',d:'Cust. Row',a:'Tractor + Str. Truck x2',n:'Twin axle tractor only'},
@@ -1058,14 +1092,14 @@ const DB=[
   {s:'am',d:'Dr 18S',a:'Stage Softside ~10am–Noon (AM→PM)',n:'Stage 3 softsides across 18N · 18S · 19N'},
   {s:'am',d:'Dr 19N',a:'Stage Softside ~10am–Noon (AM→PM)',n:'Stage 3 softsides across 18N · 18S · 19N'},
   {s:'am',d:'Dr 19S',a:'Str. Truck x2',n:'HWT Overflow Area C'},
-  {s:'am',d:'Dr 20N',a:'Str. Truck 403285',n:'Current setup · Updated 11/24/26'},
+  {s:'am',d:'Dr 20N',a:'Str. Truck 403285 OOS',n:'Performance Maintenance repairs · Water pump ordered 12/4'},
   {s:'am',d:'Dr 20S',a:'Str. Truck 403641',n:'Returned to service · Not listed on 11/30 OOS report'},
   {s:'am',d:'Dr 21N',a:'Str. Truck 402721 · 403286 OOS',n:'Replacement spare required · Awaiting parts · Updated 12/2/26'},
   {s:'am',d:'Dr 21S',a:'No assignment listed',n:'11/24 setup'},
   {s:'am',d:'Dr 22N–23N',a:'Generator — NO PARKING',n:'Stopping OK — driver must stay with truck'},
   {s:'am',d:'Dr 23S',a:'Str. Truck x2',n:'⚠️ Leave space from Dr 24N · HWT Overflow Area C'},
   {s:'am',d:'Dr 24N',a:'Str. Truck 402859',n:'Current setup · Updated 11/24/26'},
-  {s:'am',d:'Dr 24S',a:'306226 · Trailer 710341',n:'Returned to service · Removed from 12/2 OOS report'},
+  {s:'am',d:'Dr 24S',a:'306226 OOS · Trailer 710341',n:'No heat out of vents · Replacement tractor required'},
   {s:'am',d:'Dr 25N',a:'Str. Truck 403022',n:'Current remaining assignment'},
   {s:'am',d:'Dr 25S',a:'RT 903 · Tractor+Pup · 305414 · 708299(32)',n:'2nd Wave · RAMP'},
   {s:'am',d:'Dr 26',a:'Tractor+Pup · 306375 · 710342',n:'Current setup · Updated 11/24/26'},
@@ -1121,7 +1155,7 @@ const DB=[
   {s:'pm',d:'Dr 23S',a:'Str. Truck x2',n:'⚠️ Leave space from Dr 24N · HWT Overflow Area C'},
   {s:'pm',d:'Dr 24N',a:'Ground Trailer',n:'Leave clearance — trailer staging safety'},
   {s:'pm',d:'Dr 24S',a:'Empty',n:''},
-  {s:'pm',d:'Dr 25N',a:'RT 905 · 402859 (2nd) | RT 908 · 403022 (3rd) | RT 937 · 306226 · 710341 (1st)',n:'306226 returned to service · Removed from 12/2 OOS report'},
+  {s:'pm',d:'Dr 25N',a:'RT 905 · 402859 (2nd) | RT 908 · 403022 (3rd) | RT 937 · 306226 OOS · 710341 (1st)',n:'Replacement tractor required for RT 937'},
   {s:'pm',d:'Dr 25S',a:'RT 903 · 305414 · 708299',n:'2nd Wave · RAMP'},
   {s:'pm',d:'Dr 26',a:'RT 936 · 306375 · 710342',n:'1st Wave · RAMP'},
   {s:'pm',d:'Dr 26S',a:'Str. Truck x2',n:'HWT Overflow Area C'},
@@ -1140,13 +1174,13 @@ const DB=[
   {s:'tr',d:'Dr 18S (PM→AM)',a:'POSTAL',n:''},
   {s:'tr',d:'Dr 19N (PM→AM)',a:'POSTAL',n:''},
   {s:'tr',d:'Dr 19S (PM→AM)',a:'Str. Truck x2',n:'HWT Overflow Area C'},
-  {s:'tr',d:'Dr 20N (PM→AM)',a:'Str. Truck 403285',n:'Current setup · Updated 11/24/26'},
+  {s:'tr',d:'Dr 20N (PM→AM)',a:'Str. Truck 403285 OOS',n:'Performance Maintenance repairs · Water pump ordered 12/4'},
   {s:'tr',d:'Dr 20S (PM→AM)',a:'Str. Truck 403641',n:'Returned to service · Updated 11/30/26'},
   {s:'tr',d:'Dr 21N (PM→AM)',a:'Str. Truck 402721 · Spare 403286 OOS',n:'Replacement spare required · Awaiting parts · Updated 12/2/26'},
   {s:'tr',d:'Dr 21S (PM→AM)',a:'No assignment listed',n:'11/24 setup'},
   {s:'tr',d:'Dr 23S (PM→AM)',a:'Str. Truck x2',n:'⚠️ Leave space from Dr 24N · HWT Overflow Area C'},
   {s:'tr',d:'Dr 24N (PM→AM)',a:'Str. Truck 402859',n:'Current setup · Updated 11/24/26'},
-  {s:'tr',d:'Dr 24S (PM→AM)',a:'306226 · Trailer 710341',n:'Returned to service · Removed from 12/2 OOS report'},
+  {s:'tr',d:'Dr 24S (PM→AM)',a:'306226 OOS · Trailer 710341',n:'No heat out of vents · Replacement tractor required'},
   {s:'tr',d:'Dr 25N (PM→AM)',a:'Str. Truck 403022',n:'Current remaining assignment'},
   {s:'tr',d:'Dr 25S (PM→AM)',a:'RT 903 · Tractor+Pup · 305414 · 708299(32)',n:'2nd RAMP · Postal Dry Bed (Chandler) staged here Tue–Fri after HWT wraps'},
   {s:'tr',d:'Dr 26 (PM→AM)',a:'Tractor+Pup · 306375 · 710342',n:'Current setup · Updated 11/24/26'},
@@ -1161,7 +1195,7 @@ const DB=[
 
   /* ── HWT TRUCK LIST 2.0 — REV 9/20/2025 (photo) — full cross-reference ── */
   /* Spare Tractors */
-  {s:'all',d:'Spare Tractor 301513 OOS',a:'Unavailable',n:'Truck stalls when cold · Updated 11/30/26'},
+  {s:'all',d:'Spare Tractor 301513',a:'Available',n:'Removed from official OOS report 12/7/26'},
   {s:'all',d:'Spare Tractor 303771',a:'Training asset (T)',n:'HWT Spare Tractor'},
   {s:'all',d:'Spare Tractor 304703',a:'Training asset (T)',n:'HWT Spare Tractor'},
   /* Spare Straight Trucks */
@@ -1201,18 +1235,21 @@ const DB=[
   {s:'tr',d:'On Deck LASR (AM→PM)',a:'AAD24454 · 304919801141',n:'Updated 11/09/26 5:09 PM'},
   {s:'tr',d:'On Deck LAXR (AM→PM)',a:'AAD17584 · 304922180390',n:'Updated 11/09/26 5:09 PM'},
   {s:'tr',d:'On Deck LAXR (AM→PM)',a:'AAD13169 · 304920596802',n:'Updated 11/09/26 5:09 PM'},
-  {s:'tr',d:'Parking Lot (AM→PM)',a:'FedEx Ground FEDZ554941 · FEDZ569184 · Empty',n:'Source 11/29/2026'},
-  {s:'tr',d:'Parking Lot (AM→PM)',a:'Heartland X15674 · X16788 · X15178 · Empty',n:'Source 11/29/2026'},
-  {s:'tr',d:'Parking Lot (AM→PM)',a:'TOTAL 003593 · 101691 · 403183 · 832069 · 171321 · Empty',n:'Source 11/29/2026'},
-  {s:'tr',d:'Parking Lot (AM→PM)',a:'706565 dunnage · PPR 53905 empty',n:'Source 11/29/2026'},
+  {s:'tr',d:'Parking Lot (AM→PM)',a:'FedEx Ground FEDZ564756 · Empty',n:'Source 12/7/2026'},
+  {s:'tr',d:'Parking Lot (AM→PM)',a:'Heartland X15178 · X16788 · X16434 · Empty',n:'Source 12/7/2026'},
+  {s:'tr',d:'Parking Lot (AM→PM)',a:'TOTAL 180960 · 003188 · Empty',n:'Source 12/7/2026'},
+  {s:'tr',d:'Parking Lot (AM→PM)',a:'709308 · 706818 · 706827 · 706820 · 707243 · 707238 · Empty',n:'Source 12/7/2026'},
+  {s:'tr',d:'Parking Lot (AM→PM)',a:'706819 dunnage · PPR 15153 50% full · FEDZ562513 outbound 19%',n:'Source 12/7/2026'},
   {s:'tr',d:'Dr 6N (AM→PM)',a:'707239 · Dunnage',n:'Materials / staging'},
   {s:'tr',d:'Dr 7S (AM→PM)',a:'PPR pallet trailer 599005 · 63% full',n:'Pallets'},
   {s:'tr',d:'Dr 8S (AM→PM)',a:'FEDEX 706318 · Walmart',n:'Current dock situation'},
   {s:'tr',d:'Dr 9N (AM→PM)',a:'TOTAL 310322 · MC478',n:'Current dock situation'},
   {s:'tr',d:'Dr 10S (AM→PM)',a:'TOTAL 170122 · IC003',n:'Current dock situation'},
-  {s:'tr',d:'Inbound Truck MC478 (AM→PM)',a:'TOTAL 85495',n:'Inbound · Source 11/29/2026'},
-  {s:'tr',d:'Inbound Truck MC847 (AM→PM)',a:'TOTAL 911792',n:'Inbound · Source 11/29/2026'},
-  {s:'all',d:'Spares — Tractors',a:'301513 OOS · 303771(T) · 304703(T)',n:'301513 unavailable · T = Training asset · Updated 11/30/26'},
+  {s:'tr',d:'Inbound Truck IC003 (AM→PM)',a:'TOTAL 501974',n:'No ETA updates · Source 12/7/2026'},
+  {s:'tr',d:'Inbound Truck TX414 (AM→PM)',a:'TOTAL 302011',n:'No ETA updates · Source 12/7/2026'},
+  {s:'tr',d:'Inbound Truck MC847 (AM→PM)',a:'TOTAL 705141',n:'Inbound · Source 12/7/2026'},
+  {s:'tr',d:'Inbound Truck TX809 (AM→PM)',a:'TOTAL 176188',n:'Inbound · Source 12/7/2026'},
+  {s:'all',d:'Spares — Tractors',a:'301513 · 303771(T) · 304703(T)',n:'301513 returned to service · T = Training asset · Updated 12/7/26'},
   {s:'all',d:'Spares — Str. Trucks',a:'401230 · 401549 · 401553 · 401600 · 401667',n:''},
   {s:'all',d:'Spares — Lift Gate 28ft',a:'704374(T) · 704376 · 704908 · 704675',n:''},
   {s:'all',d:'Spares — Lift Gate 32ft',a:'706440 · 707896',n:''},
@@ -1225,7 +1262,7 @@ const DB=[
   {s:'all',d:'Shuttle — LHU',a:'403641',n:'Returned to service · Updated 11/30/26'},
   {s:'all',d:'Shuttle — SOW',a:'403640',n:''},
   {s:'all',d:'Shuttle Spares',a:'402519 · 401553 · 401549 · 401600 · 401667',n:''},
-  {s:'all',d:'M-Str. Trucks',a:'403283 · 402941 · 403285',n:'403285 returned to service 11/20/26'},
+  {s:'all',d:'M-Str. Trucks',a:'403283 · 402941 · 403285 OOS',n:'403285 Performance Maintenance repairs · Updated 12/7/26'},
   {s:'all',d:'HWT RT 902',a:'Truck 402858 · Dr 20S · 2nd RAMP',n:''},
   {s:'all',d:'HWT RT 903',a:'Truck 305414 · Trailer 708299 · Dr 25S · 2nd RAMP',n:''},
   {s:'all',d:'HWT RT 904',a:'Truck 403020 · Dr 24N · 3rd RAMP',n:''},
@@ -1237,7 +1274,7 @@ const DB=[
   {s:'all',d:'HWT RT 911',a:'Truck 305753 · Trailer 710373 · Dr 21S · 2nd RAMP',n:''},
   {s:'all',d:'HWT RT 912',a:'Truck 305201 · Trailer 709553 · Dr 21S · 3rd DROP LOT',n:''},
   {s:'all',d:'HWT RT 914',a:'Truck 304925 · Trailer 710378 · Dr 24S · 2nd RAMP',n:''},
-  {s:'all',d:'HWT RT 920',a:'Truck 304923 · Trailer 709228 · Dr 20N',n:'Returned to service 12/1/26 · 2nd RAMP'},
+  {s:'all',d:'HWT RT 920',a:'Truck 304923 OOS · Trailer 709228 · Dr 20N',n:'Replacement tractor required · 2nd RAMP'},
   {s:'all',d:'HWT RT 925',a:'Truck 304928 · Trailer 712377 · Dr 21N · 2nd DROP LOT',n:''},
   {s:'all',d:'HWT RT 930',a:'Truck 403286 OOS · Spare at Dr 21N',n:'Replacement required · Awaiting parts · Updated 12/2/26'},
   {s:'all',d:'HWT RT 931',a:'Truck 402446 · Dr 24N · 1st RAMP',n:''},
@@ -1245,7 +1282,7 @@ const DB=[
   {s:'all',d:'HWT RT 933',a:'Truck 403640 · INSIDE · RAMP',n:''},
   {s:'all',d:'HWT RT 934',a:'Truck 402721 · Dr 21N current setup',n:'Base route: 1st RAMP · Updated 11/24/26'},
   {s:'all',d:'HWT RT 936',a:'Truck 306375 · Trailer 710342 · Dr 26 · 1st RAMP',n:''},
-  {s:'all',d:'HWT RT 937',a:'Truck 306226 · Trailer 710341 · Dr 24S',n:'Returned to service · Removed from 12/2 OOS report'},
+  {s:'all',d:'HWT RT 937',a:'Truck 306226 OOS · Trailer 710341 · Dr 24S',n:'No heat out of vents · Replacement tractor required'},
 
   /* ── AM ROUTE SHEET — MONDAY 11/23/2026 ── */
   {s:'am',d:'Route MSC 91 (MSC91)',a:'Cheyana · Pull 4:20',n:'Vehicle 305216 · Trailer 712052 · Monday 11/23/2026'},
@@ -1321,19 +1358,22 @@ const DB=[
   {s:'pm',d:'Emp# 429890',a:'Brian Chick · Unit 305575',n:'Start 1230'},
   {s:'pm',d:'Emp# 655184',a:'Hansel Cedillos · Unit 306224',n:'Start 1945'},
 
-  /* ── CURRENT OOS — official daily report 12/2/26 ── */
-  {s:'pm',d:'OOS 709471',a:'Accident damage — curtain side ripped off · 77 days',n:'WO G12820482 · Removed 9/16/26 · With body shop; waiting on parts · Vendor: SW Collision'},
-  {s:'pm',d:'OOS 707154',a:'Accident damage — roof · 50 days',n:'WO G12981980 · Removed 10/13/26 · Vendor: SW Collision'},
-  {s:'pm',d:'OOS 704710',a:'Rear door folded in half, accident damage · 43 days',n:'WO G13076881 · Removed 10/20/26 · Vendor: SW Collision'},
-  {s:'pm',d:'OOS 301513',a:'Truck stalls when cold · 22 days',n:'WO G13257329 · Removed 11/10/26 · Vendor: Freightliner'},
-  {s:'pm',d:'OOS 305215',a:'One Box rear attachment broken · 16 days',n:'WO G13316475 · Removed 11/16/26 · Rear air-leak concern remains'},
-  {s:'pm',d:'OOS 403286',a:'VIR — heater not hot · 8 days',n:'WO G13411248 · Removed 11/24/26 · Awaiting parts'},
-  {s:'pm',d:'OOS 305973',a:'Performance Maintenance — multiple PMs · 2 days',n:'WO G13062148 · Removed 11/30/26 · Mid-PM; DPFs on order'},
-  {s:'pm',d:'OOS 706828',a:'Performance Maintenance · 1 day',n:'WO G13497029 · Removed 12/1/26 · PM complete; additional repairs remain'},
-  {s:'all',d:'Asset 304926',a:'Returned to service',n:'Removed from official OOS report 12/1/26 · Current location not provided'},
-  {s:'all',d:'Asset 305754',a:'Returned to service',n:'Removed from official OOS report 12/2/26 · Assigned to Lalo Kafaty'},
-  {s:'all',d:'Asset 306226',a:'Returned to service',n:'Removed from official OOS report 12/2/26 · RT 937 · Trailer 710341'},
-  {s:'all',d:'Asset 705220',a:'Returned to service',n:'PM completed · Removed from official OOS report 12/2/26'},
+  /* ── CURRENT OOS — official daily report 12/7/26 ── */
+  {s:'pm',d:'OOS 709471',a:'Accident damage — curtain side ripped off · 82 days',n:'Removed 9/16/26 · Body shop; waiting on parts · Vendor: SW Collision'},
+  {s:'pm',d:'OOS 707154',a:'Accident damage — roof · 55 days',n:'Removed 10/13/26 · Estimate approved · Vendor: SW Collision'},
+  {s:'pm',d:'OOS 704710',a:'Rear door folded in half, accident damage · 48 days',n:'Removed 10/20/26 · Body shop · Vendor: SW Collision'},
+  {s:'pm',d:'OOS 709553',a:'Liftgate switch and pump assembly · 31 days',n:'Removed 11/6/26 · Parts ordered'},
+  {s:'pm',d:'OOS 403286',a:'VIR — liftgate leaks down · 13 days',n:'Removed 11/24/26 · Right cylinder ordered'},
+  {s:'pm',d:'OOS 305973',a:'Performance Maintenance — multiple PMs; needs One Box · 7 days',n:'Removed 11/30/26 · DPFs on order'},
+  {s:'pm',d:'OOS 705220',a:'PM repairs — suspension worn · 7 days',n:'Removed 11/30/26 · Send-out approved · Vendor: TEC Equipment'},
+  {s:'pm',d:'OOS 302633',a:'No start · 5 days',n:'Removed 12/2/26 · Starter relay and switch ordered'},
+  {s:'pm',d:'OOS 306226',a:'No heat out of vents · 5 days',n:'Removed 12/2/26 · Possible clogged heater core'},
+  {s:'pm',d:'OOS 304923',a:'CEL on; recurring dealer codes · 4 days',n:'Removed 12/3/26 · Dealer pickup requested · Vendor: FTL'},
+  {s:'pm',d:'OOS 403285',a:'Performance Maintenance repairs · 3 days',n:'Removed 12/4/26 · Water pump ordered'},
+  {s:'pm',d:'OOS 304926',a:'Performance Maintenance and repairs · 0 days',n:'Removed 12/7/26 · Repairing air leaks'},
+  {s:'all',d:'Asset 301513',a:'Returned to service',n:'Removed from official OOS report 12/7/26'},
+  {s:'all',d:'Asset 305215',a:'Returned to service',n:'Removed from official OOS report 12/7/26'},
+  {s:'all',d:'Asset 706828',a:'Returned to service',n:'Removed from official OOS report 12/7/26'},
 
   /* ── RENTAL TRUCKS — Penske / FedEx cross-reference ── */
   {s:'all',d:'Rental Penske 236014',a:'FedEx asset 4333961',n:'Available · Rental fleet'},
@@ -1353,7 +1393,7 @@ const DB=[
   {s:'am',d:'Tractor 305224',a:'Dr 14N — with LA Trailer',n:'AM shift'},
 
   /* ── AM HWT TRACTORS (by tractor#) ── */
-  {s:'am',d:'Tractor 304923',a:'RT 920 · Dr 20N · Trailer 709228(32)',n:'Returned to service 12/1/26 · 2nd Wave · RAMP'},
+  {s:'am',d:'Tractor 304923 OOS',a:'RT 920 · Dr 20N · Trailer 709228(32)',n:'Replacement tractor required · 2nd Wave · RAMP'},
   {s:'am',d:'Tractor 304924',a:'RT 907 · Dr 24N · Trailer 709222(32)',n:'2nd Wave · RAMP · Tractor+Pup'},
   {s:'am',d:'Tractor 304925',a:'RT 914 · Dr 24S · Trailer 710378(32)',n:'2nd Wave · RAMP · Tractor+Pup'},
   {s:'am',d:'Tractor 304928',a:'RT 925 · Dr 21N · Trailer 712377(28)',n:'2nd Wave · DROP LOT · Tractor+Pup'},
@@ -1361,7 +1401,7 @@ const DB=[
   {s:'am',d:'Tractor 305414',a:'RT 903 · Dr 25S · Trailer 708299(32)',n:'2nd Wave · RAMP · Tractor+Pup'},
   {s:'am',d:'Tractor 305572',a:'RT 910 · Dr 21N · Trailer 709552(32)',n:'3rd Wave · RAMP · Tractor+Pup'},
   {s:'am',d:'Tractor 305753',a:'RT 911 · Dr 21S · Trailer 710373(32)',n:'2nd Wave · RAMP · Tractor+Pup'},
-  {s:'am',d:'Tractor 306226',a:'RT 937 · Dr 24S · Trailer 710341(32)',n:'Returned to service · Removed from 12/2 OOS report · 1st Wave · RAMP'},
+  {s:'am',d:'Tractor 306226 OOS',a:'RT 937 · Dr 24S · Trailer 710341(32)',n:'No heat out of vents · Replacement tractor required · 1st Wave · RAMP'},
   {s:'am',d:'Tractor 306375',a:'RT 936 · Dr 26 · Trailer 710342(32)',n:'1st Wave · RAMP · Tractor+Pup'},
 
   /* ── AM HWT STR. TRUCKS (by truck#) ── */
@@ -1372,7 +1412,7 @@ const DB=[
   {s:'am',d:'Str. Truck 403020',a:'RT 904 · Dr 24N',n:'3rd Wave · RAMP'},
   {s:'am',d:'Str. Truck 403022',a:'RT 908 · Dr 25N',n:'3rd Wave · RAMP'},
   {s:'am',d:'Str. Truck 403060',a:'RT 906 · Dr 24S',n:'3rd Wave · RAMP'},
-  {s:'am',d:'Str. Truck 403285',a:'Dr 20N',n:'Current setup · Updated 11/24/26'},
+  {s:'am',d:'Str. Truck 403285 OOS',a:'Dr 20N',n:'Performance Maintenance repairs · Water pump ordered 12/4'},
   {s:'am',d:'Str. Truck 403286 OOS',a:'Spare · Dr 21N',n:'Replacement required · Awaiting parts · Updated 12/2/26 · Base route RT 930'},
   {s:'am',d:'Str. Truck 403640',a:'RT 933 · INSIDE',n:'RAMP'},
   {s:'am',d:'Str. Truck 403641',a:'RT 932 · Dr 20S',n:'Returned to service · Updated 11/30/26'},
@@ -1381,10 +1421,10 @@ const DB=[
   {s:'am',d:'Trailer 712377',a:'RT 925 · Tractor 304928 · Dr 21N',n:'28ft · 2nd Wave · DROP LOT'},
   {s:'am',d:'Trailer 708299',a:'RT 903 · Tractor 305414 · Dr 25S',n:'32ft · 2nd Wave · RAMP'},
   {s:'am',d:'Trailer 709222',a:'RT 907 · Tractor 304924 · Dr 24N',n:'32ft · 2nd Wave · RAMP'},
-  {s:'am',d:'Trailer 709228',a:'RT 920 · Tractor 304923 · Dr 20N',n:'304923 returned to service 12/1/26 · 32ft · 2nd Wave · RAMP'},
+  {s:'am',d:'Trailer 709228',a:'RT 920 · Tractor 304923 OOS · Dr 20N',n:'Replacement tractor required · 32ft · 2nd Wave · RAMP'},
   {s:'am',d:'Trailer 709552',a:'RT 910 · Tractor 305572 · Dr 21N',n:'32ft · 3rd Wave · RAMP'},
   {s:'am',d:'Trailer 709553',a:'RT 912 · Tractor 305201 · Dr 21S',n:'32ft · 3rd Wave · DROP LOT'},
-  {s:'am',d:'Trailer 710341',a:'RT 937 · Tractor 306226 · Dr 24S',n:'Tractor returned to service · Removed from 12/2 OOS report · 32ft · 1st Wave'},
+  {s:'am',d:'Trailer 710341',a:'RT 937 · Tractor 306226 OOS · Dr 24S',n:'Replacement tractor required · 32ft · 1st Wave'},
   {s:'am',d:'Trailer 710342',a:'RT 936 · Tractor 306375 · Dr 26',n:'32ft · 1st Wave · RAMP'},
   {s:'am',d:'Trailer 710373',a:'RT 911 · Tractor 305753 · Dr 21S',n:'32ft · 2nd Wave · RAMP'},
   {s:'am',d:'Trailer 710378',a:'RT 914 · Tractor 304925 · Dr 24S',n:'32ft · 2nd Wave · RAMP'},
@@ -1409,24 +1449,41 @@ function clearSearch(){
 }
 
 // ── TRAILER AUDIT ──────────────────────────────────────────────────
-const TA_STORE='phxr_ta_v15';
+const TA_STORE='phxr_ta_v16';
 const TA_TABS=['am','pm','tram','trpm'];
 const TA_LABELS={am:'AM',pm:'PM',tram:'Transition AM',trpm:'Transition PM'};
 const TA_LATEST_AUDIT_ROWS=[
-  {trailer:'Heartland X15674',door:'6N',contents:'MT',uld:'',notes:'OC200'},
-  {trailer:'Heartland X16788',door:'6S',contents:'MT',uld:'',notes:'OC008'},
-  {trailer:'Heartland X15178',door:'7N',contents:'MT',uld:'',notes:'OC220'},
-  {trailer:'PPR 53905',door:'7S',contents:'MT',uld:'Pallets',notes:'Pallet trailer'},
-  {trailer:'FEDZ554941',door:'8N',contents:'MT',uld:'',notes:'FedEx Ground'},
-  {trailer:'TOTAL 003593',door:'8S',contents:'MT',uld:'',notes:'IC003'},
-  {trailer:'FEDZ569184',door:'9S',contents:'MT',uld:'',notes:'FedEx Ground'},
-  {trailer:'TOTAL 101691',door:'10S',contents:'MT',uld:'',notes:'MC818'},
-  {trailer:'706565',door:'12N',contents:'MT',uld:'Dunnage',notes:''},
-  {trailer:'TOTAL 403183',door:'13N',contents:'MT',uld:'',notes:'MC494'},
-  {trailer:'TOTAL 832069',door:'13S',contents:'MT',uld:'',notes:'MC491'},
-  {trailer:'TOTAL 171321',door:'14N',contents:'MT',uld:'',notes:'MC882'},
+  {trailer:'402941',door:'Customer Service',contents:'MT',uld:'',notes:''},
+  {trailer:'402519',door:'Customer Service',contents:'MT',uld:'',notes:''},
+  {trailer:'403283',door:'Customer Service',contents:'MT',uld:'',notes:''},
+  {trailer:'401549',door:'Customer Service',contents:'MT',uld:'',notes:''},
+  {trailer:'402446',door:'Customer Service',contents:'MT',uld:'',notes:''},
+  {trailer:'Heartland X15178',door:'5N',contents:'MT',uld:'',notes:''},
+  {trailer:'Heartland X16788',door:'5S',contents:'MT',uld:'',notes:''},
+  {trailer:'Heartland X16434',door:'6N',contents:'MT',uld:'',notes:''},
+  {trailer:'PPR pallet trailer 15153',door:'7N',contents:'MT',uld:'Pallets',notes:''},
+  {trailer:'706819',door:'7S',contents:'MT',uld:'Dunnage',notes:''},
+  {trailer:'TOTAL 180960',door:'8N',contents:'MT',uld:'',notes:'MC487'},
+  {trailer:'707243',door:'8S',contents:'MT',uld:'',notes:'Walmart'},
+  {trailer:'706820',door:'9N',contents:'MT',uld:'',notes:'GXO'},
+  {trailer:'709308',door:'9S',contents:'MT',uld:'',notes:'American Eagle'},
+  {trailer:'706818',door:'10N',contents:'MT',uld:'',notes:'Chevy'},
+  {trailer:'712052',door:'10S',contents:'MT',uld:'',notes:''},
+  {trailer:'707238',door:'Hybrid spot (between 10S and 11N)',contents:'MT',uld:'',notes:'Walmart'},
+  {trailer:'707228',door:'11S',contents:'FRT',uld:'Bulk loaded',notes:'Outbound 42 · AZ Freight'},
+  {trailer:'Ground FEDZ564756',door:'12N',contents:'MT',uld:'',notes:''},
+  {trailer:'706827',door:'13N',contents:'MT',uld:'',notes:'Sweetwater'},
+  {trailer:'712050',door:'14N',contents:'MT',uld:'',notes:''},
+  {trailer:'712051',door:'17N',contents:'MT',uld:'',notes:''},
+  {trailer:'402583',door:'19S',contents:'MT',uld:'',notes:''},
+  {trailer:'Ground FEDZ562513',door:'Generator',contents:'FRT',uld:'Bulk loaded',notes:'Outbound · NL93'},
+  {trailer:'403060',door:'Generator',contents:'MT',uld:'',notes:''},
+  {trailer:'401667',door:'26S',contents:'MT',uld:'',notes:''},
+  {trailer:'403020',door:'26S',contents:'MT',uld:'',notes:''},
+  {trailer:'403286',door:'VMX',contents:'MT',uld:'',notes:'OOS'},
+  {trailer:'403285',door:'VMX',contents:'MT',uld:'',notes:'OOS'},
 ];
-const TA_LATEST_AUDIT_META={updatedDate:'11/30/2026',updatedTime:'',updatedName:'',updatedEE:''};
+const TA_LATEST_AUDIT_META={updatedDate:'12/7/2026',updatedTime:'',updatedName:'',updatedEE:''};
 function taLatestAudit(){
   return {...TA_LATEST_AUDIT_META,rows:TA_LATEST_AUDIT_ROWS.map(r=>({...r}))};
 }
@@ -1519,7 +1576,7 @@ function taRender(tab){
     h+=`<div id="ta-inbound-wrap" style="margin-bottom:10px;border-radius:8px;overflow:hidden;border:1px solid rgba(251,191,36,0.35);">
       <div onclick="(function(){var b=document.getElementById('ta-inbound-body');var a=document.getElementById('ta-inbound-arrow');if(b.style.display==='none'){b.style.display='';a.textContent='▲';}else{b.style.display='none';a.textContent='▼';}})()" style="display:flex;align-items:center;gap:8px;padding:9px 12px;background:rgba(251,191,36,0.14);border-bottom:1px solid rgba(251,191,36,0.3);cursor:pointer;user-select:none;">
         <span style="font-size:13px;font-weight:700;color:var(--yellow);letter-spacing:0.6px;flex:1;">📥 INBOUND TRUCKS</span>
-        <span style="font-size:10px;color:var(--text3);">Source 11/29/2026</span>
+        <span style="font-size:10px;color:var(--text3);">Source 12/7/2026</span>
         <span id="ta-inbound-arrow" style="font-size:10px;color:var(--yellow);">▲</span>
       </div>
       <div id="ta-inbound-body" style="background:var(--bg3);">
@@ -1531,20 +1588,32 @@ function taRender(tab){
             <th style="padding:6px 10px;text-align:left;font-size:10px;letter-spacing:0.4px;text-transform:uppercase;color:var(--yellow);border-bottom:1px solid rgba(251,191,36,0.2);">Status</th>
           </tr>
           <tr style="background:rgba(251,191,36,0.08);border-bottom:1px solid var(--border);">
-            <td style="padding:7px 10px;font-weight:700;color:var(--yellow);">MC478</td>
+            <td style="padding:7px 10px;font-weight:700;color:var(--yellow);">IC003</td>
             <td style="padding:7px 10px;font-weight:700;color:var(--teal);">TOTAL</td>
-            <td style="padding:7px 10px;font-family:monospace;color:var(--text);font-weight:700;">85495</td>
-            <td style="padding:7px 10px;color:var(--yellow);font-size:11px;font-weight:600;">Inbound<br><span style="font-size:10px;color:var(--text3);font-weight:400;">11/29/2026</span></td>
+            <td style="padding:7px 10px;font-family:monospace;color:var(--text);font-weight:700;">501974</td>
+            <td style="padding:7px 10px;color:var(--yellow);font-size:11px;font-weight:600;">No ETA updates<br><span style="font-size:10px;color:var(--text3);font-weight:400;">12/7/2026</span></td>
+          </tr>
+          <tr style="background:rgba(251,191,36,0.08);border-bottom:1px solid var(--border);">
+            <td style="padding:7px 10px;font-weight:700;color:var(--yellow);">TX414</td>
+            <td style="padding:7px 10px;font-weight:700;color:var(--teal);">TOTAL</td>
+            <td style="padding:7px 10px;font-family:monospace;color:var(--text);font-weight:700;">302011</td>
+            <td style="padding:7px 10px;color:var(--yellow);font-size:11px;font-weight:600;">No ETA updates<br><span style="font-size:10px;color:var(--text3);font-weight:400;">12/7/2026</span></td>
           </tr>
           <tr style="background:rgba(251,191,36,0.08);border-bottom:1px solid var(--border);">
             <td style="padding:7px 10px;font-weight:700;color:var(--yellow);">MC847</td>
             <td style="padding:7px 10px;font-weight:700;color:var(--teal);">TOTAL</td>
-            <td style="padding:7px 10px;font-family:monospace;color:var(--text);font-weight:700;">911792</td>
-            <td style="padding:7px 10px;color:var(--yellow);font-size:11px;font-weight:600;">Inbound<br><span style="font-size:10px;color:var(--text3);font-weight:400;">11/29/2026</span></td>
+            <td style="padding:7px 10px;font-family:monospace;color:var(--text);font-weight:700;">705141</td>
+            <td style="padding:7px 10px;color:var(--yellow);font-size:11px;font-weight:600;">Inbound<br><span style="font-size:10px;color:var(--text3);font-weight:400;">12/7/2026</span></td>
+          </tr>
+          <tr style="background:rgba(251,191,36,0.08);border-bottom:1px solid var(--border);">
+            <td style="padding:7px 10px;font-weight:700;color:var(--yellow);">TX809</td>
+            <td style="padding:7px 10px;font-weight:700;color:var(--teal);">TOTAL</td>
+            <td style="padding:7px 10px;font-family:monospace;color:var(--text);font-weight:700;">176188</td>
+            <td style="padding:7px 10px;color:var(--yellow);font-size:11px;font-weight:600;">Inbound<br><span style="font-size:10px;color:var(--text3);font-weight:400;">12/7/2026</span></td>
           </tr>
         </table>
         <div style="padding:7px 10px;font-size:10px;color:var(--text3);background:rgba(251,191,36,0.06);border-top:1px solid rgba(251,191,36,0.15);font-style:italic;">
-          Current inbound status from the PHX yard update · Source communication dated 11/29/2026 · Vessel cons omitted
+          Current inbound status from the PHX yard update · Source communication dated 12/7/2026 · Vessel cons omitted
         </div>
       </div>
     </div>`;

@@ -1,0 +1,68 @@
+# PHXR Parking Plan Project Handoff
+
+## Project
+
+- Repository: `H:\AI\PHXR-parking-plan`
+- Branch: `main`
+- Live site: `https://bigdiazenergy.github.io/PHXR-parking-plan/`
+- Primary application: `index.html`
+- Publication: GitHub Pages through `scripts\meka-publish.ps1`
+- Meka/OpenClaw is authorized to edit, commit, push, and publish this repository.
+
+This static parking-plan site is separate from the PHXR Yard Board / SmartOps Power Apps and SharePoint workflow. Do not mix their records or deployment steps.
+
+## Operating Rule
+
+Before final commit or publication, stop and ask for clarification whenever a supplied asset number, trailer number, door, route, status, or date cannot be read confidently. Show the user the uncertain field and its visible context. Never guess or silently omit it.
+
+## Update Contract
+
+1. Treat the newest dated source as authoritative for its domain.
+2. Replace the previous OOS set with the latest official report. Assets absent from the newest report are returned to service unless the user says otherwise.
+3. Synchronize every OOS change across the visible OOS table, dock/route assignments, transition views, Heavyweight records, driver records, and Find My Spot.
+4. Apply each trailer audit to AM, PM, Transition AM, and Transition PM. Increment `TA_STORE` when replacing defaults so browsers do not retain stale local data.
+5. Synchronize parking-lot and inbound-truck updates across the shared Current Yard Snapshot, AM-to-PM transition display, PM audit inbound panel, and Find My Spot.
+6. Omit vessel-consignment numbers unless the user explicitly requests them.
+7. Preserve unrelated route, driver, rental, drop-lot, and historical setup data.
+8. Do not stage or delete backup files such as `*.bak*`.
+
+## Current Release Baseline
+
+- Operational source date: `12/7/2026`
+- OOS source: official Location Daily OOS Report
+- Trailer audit source: Trailer Audit Worksheet dated `12/7/2026`
+- Yard snapshot source: Parking lot inbound trailer check dated `12/7/2026`
+- The separate inbound-route alert is intentionally deferred because its source screenshot was unreadable.
+- Trailer audit includes a labeled hybrid spot between `10S` and `11N`.
+- Work-order values are not required when the asset number is legible and authoritative.
+
+## Source Locations in `index.html`
+
+- Shared trailer audit: `TA_LATEST_AUDIT_ROWS`, `TA_LATEST_AUDIT_META`, and the PM inbound panel inside `taRender()`.
+- Shared yard snapshot: `#yard-snapshot`.
+- Official OOS table: the `Out of Service (OOS) - PHXRT` section.
+- Find My Spot: the `DB` array.
+- Static AM, PM, and Transition assignments: their respective HTML panels above `DB`.
+
+## Verification and Publish
+
+Before publishing:
+
+```powershell
+git diff --check
+rg -n "Source 11/29|official daily report 12/2|CURRENT OOS.*12/2" index.html
+```
+
+Confirm the newest OOS asset set appears in both the visible table and `DB`, and search for contradictory `OOS`, `returned to service`, and replacement messages.
+
+Publish from the repository root:
+
+```powershell
+.\scripts\meka-publish.ps1 -Message "Refresh PHXR operational data" -ExpectedText "12/7/2026"
+```
+
+The script fetches `origin/main`, enforces an allowlist, commits approved files, pushes, and polls the live Pages site for the expected text.
+
+## Next Session Prompt
+
+Open `PROJECT_HANDOFF.md`, inspect `git status` and the latest commits, then continue the PHXR parking-plan project. Follow the clarification gate before publication, synchronize every source across all related views and Find My Spot, verify the live GitHub Pages result, and preserve unrelated data and backup files.

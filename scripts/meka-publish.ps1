@@ -61,6 +61,7 @@ $allowedFiles = @(
     "index.html",
     "fedex-yard-plan.html",
     "README.md",
+    "PROJECT_HANDOFF.md",
     "AGENTS.md",
     "scripts/meka-publish.ps1"
 )
@@ -84,7 +85,7 @@ if ($blocked.Count -gt 0) {
     Fail "Refusing to publish because unexpected files are modified: $($blocked -join ', ')"
 }
 
-Run-Git @("add", "--", "index.html", "fedex-yard-plan.html", "README.md", "AGENTS.md", "scripts/meka-publish.ps1")
+Run-Git @("add", "--", "index.html", "fedex-yard-plan.html", "README.md", "PROJECT_HANDOFF.md", "AGENTS.md", "scripts/meka-publish.ps1")
 
 $cached = & git diff --cached --name-only
 if ($LASTEXITCODE -ne 0) {
