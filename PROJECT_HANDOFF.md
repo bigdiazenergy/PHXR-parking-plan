@@ -30,10 +30,10 @@ Before final commit or publication, stop and ask for clarification whenever a su
 
 - Operational source date: `12/7/2026`
 - OOS source: official Location Daily OOS Report
-- Trailer audit source: Trailer Audit Worksheet dated `12/7/2026`
+- Trailer audit source: Trailer Audit Worksheet dated `12/8/2026`
 - Yard snapshot source: Parking lot inbound trailer check dated `12/7/2026`
 - The separate inbound-route alert is intentionally deferred because its source screenshot was unreadable.
-- Trailer audit includes a labeled hybrid spot between `10S` and `11N`.
+- The `12/8/2026` trailer audit assigns the first four straight trucks to Front Parking, has no `23N` entry, and places `557553` at `24N`.
 - Work-order values are not required when the asset number is legible and authoritative.
 
 ## Source Locations in `index.html`
@@ -58,7 +58,7 @@ Confirm the newest OOS asset set appears in both the visible table and `DB`, and
 Publish from the repository root:
 
 ```powershell
-.\scripts\meka-publish.ps1 -Message "Refresh PHXR operational data" -ExpectedText "12/7/2026"
+.\scripts\meka-publish.ps1 -Message "Refresh PHXR trailer audit" -ExpectedText "12/8/2026"
 ```
 
 The script fetches `origin/main`, enforces an allowlist, commits approved files, pushes, and polls the live Pages site for the expected text.
