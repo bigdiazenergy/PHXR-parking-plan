@@ -34,6 +34,7 @@ Before final commit or publication, stop and ask for clarification whenever a su
 - Yard snapshot source: Parking lot inbound trailer check dated `12/7/2026`
 - The separate inbound-route alert is intentionally deferred because its source screenshot was unreadable.
 - The `12/8/2026` trailer audit assigns the first four straight trucks to Front Parking, has no `23N` entry, and places `557553` at `24N`.
+- Samantha Robertson's Wikiup/Vegas truck `305973` is OOS. Use `304928` as the standard PM replacement until it returns to service; the Friday setup uses `305224`. The route remains at Dr `19N` with the FedEx hardside rollerbed.
 - Work-order values are not required when the asset number is legible and authoritative.
 
 ## Source Locations in `index.html`
