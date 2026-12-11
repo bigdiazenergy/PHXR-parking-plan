@@ -28,15 +28,16 @@ Before final commit or publication, stop and ask for clarification whenever a su
 
 ## Current Release Baseline
 
-- Operational source date: `12/10/2026`
-- OOS source: official Location Daily OOS Report dated `12/10/2026`
+- Operational source date: `12/11/2026`
+- OOS source: official Location Daily OOS Report dated `12/11/2026`
 - Trailer audit source: Trailer Audit Worksheet dated `12/8/2026`
-- Yard snapshot source: parking-lot check dated `12/7/2026`; inbound-truck check dated `12/10/2026`
-- Current inbound truck: `MC699`, carrier `TOTAL`, trailer `764840`.
+- Yard snapshot source: parking-lot check dated `12/7/2026`; inbound-truck check dated `12/11/2026`
+- Current inbound trucks: `MC882`, carrier `TOTAL`, trailer `171321`; and `TX812`, carrier `TOTAL`, trailer `310412`.
 - Heavyweight PM-to-AM setup dated `12/10/2026`: `20N 403640`, `20S 403641`, `21N 402721` with spare `403285`, `21S drybed`, `24N 306226 / 710341`, `24S 402859`, and `26 306375 / 710342`.
-- Current OOS assets: `709471`, `707154`, `704710`, `709553`, `305973`, `705220`, `302633`, `306226`, `305752`, `403283`, and `711980`.
+- Upcoming door plan effective Tuesday `12/15/2026`: `24N MSA trucks`, `24S Postal truck`, `25N blank`, and `25S Yuma truck`. Preserve the current assignments through `12/14/2026`.
+- Current OOS assets: `709471`, `707154`, `704710`, `709553`, `305973`, `705220`, `302633`, `306226`, `305752`, `403283`, `711980`, and `305200`.
 - `403286`, `304923`, `403285`, and `304926` returned to service because they are absent from the `12/10/2026` official OOS report.
-- A newer three-page trailer-audit image dated `12/10/2026` was supplied but is explicitly deferred: multiple handwritten trailer and door fields are unreadable. The published shared audit therefore remains the confirmed `12/8/2026` audit until clarified.
+- A newer trailer-audit image was supplied but is explicitly deferred until a clearer copy is available. The published shared audit therefore remains the confirmed `12/8/2026` audit until clarified.
 - The separate inbound-route alert is intentionally deferred because its source screenshot was unreadable.
 - The `12/8/2026` trailer audit assigns the first four straight trucks to Front Parking, has no `23N` entry, and places `557553` at `24N`.
 - Samantha Robertson's Wikiup/Vegas truck `305973` is OOS. Use `304928` as the standard PM replacement until it returns to service; the Friday setup uses `305224`. The route remains at Dr `19N` with the FedEx hardside rollerbed.
@@ -64,7 +65,7 @@ Confirm the newest OOS asset set appears in both the visible table and `DB`, and
 Publish from the repository root:
 
 ```powershell
-.\scripts\meka-publish.ps1 -Message "Refresh PHXR operations for December 10" -ExpectedText "12/10/2026"
+.\scripts\meka-publish.ps1 -Message "Refresh PHXR operations for December 11" -ExpectedText "12/11/2026"
 ```
 
 The script fetches `origin/main`, enforces an allowlist, commits approved files, pushes, and polls the live Pages site for the expected text.
