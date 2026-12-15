@@ -34,8 +34,8 @@ Before final commit or publication, stop and ask for clarification whenever a su
 - Yard snapshot source: parking-lot and inbound-truck check dated `12/14/2026`.
 - Current inbound trucks: `MC847`, carrier `TOTAL`, trailer `173391`; and `TX809`, carrier `TOTAL`, trailer `403278`.
 - Ad hoc arrival: `TX811` from MEM is scheduled Wednesday `12/16/2026` at `1:30`; it is a Tuesday day-sort truck with volume due Wednesday.
-- Heavyweight PM-to-AM setup dated `12/10/2026`: `20N 403640`, `20S 403641`, `21N 402721` with spare `403285`, `21S drybed`, `24N 306226 / 710341`, `24S 402859`, and `26 306375 / 710342`.
-- Upcoming door plan effective Tuesday `12/15/2026`: `24N MSA trucks`, `24S Postal truck`, `25N blank`, and `25S Yuma truck`. Preserve the current assignments through `12/14/2026`.
+- Heavyweight PM-to-AM setup dated `12/10/2026`: `20N 403640`, `20S 403641`, `21N 402721` with spare `403285`, `21S drybed`, and `26 306375 / 710342`.
+- AM and PM-to-AM lower-dock plan effective Tuesday `12/15/2026`, confirmed by Mike on `12/14/2026`: `24N MSCA trucks`, `24S Postal truck`, `25N FLGA tractor truck`, and `25S Yuma truck`. Replacement staging doors for displaced HWT equipment and the Chandler drybed are pending. The PM-operations map covers the earlier shift.
 - Current OOS assets: `709471`, `707154`, `704710`, `709553`, `305973`, `705220`, `306226`, `305752`, `403283`, `711980`, `305200`, `305201`, `704790`, `304012`, and `306375`.
 - `302633` returned to service because it is absent from the `12/14/2026` official OOS report.
 - `403286`, `304923`, `403285`, and `304926` returned to service because they are absent from the `12/10/2026` official OOS report.
@@ -67,7 +67,7 @@ Confirm the newest OOS asset set appears in both the visible table and `DB`, and
 Publish from the repository root:
 
 ```powershell
-.\scripts\meka-publish.ps1 -Message "Refresh PHXR operations for December 14" -ExpectedText "12/14/2026"
+.\scripts\meka-publish.ps1 -Message "Activate PHXR December 15 AM door plan" -ExpectedText "AM Door Plan · Effective Tuesday 12/15/2026"
 ```
 
 The script fetches `origin/main`, enforces an allowlist, commits approved files, pushes, and polls the live Pages site for the expected text.
