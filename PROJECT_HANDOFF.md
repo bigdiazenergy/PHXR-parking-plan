@@ -28,15 +28,16 @@ Before final commit or publication, stop and ask for clarification whenever a su
 
 ## Current Release Baseline
 
-- Operational source date: `12/14/2026`
-- OOS source: official Location Daily OOS Report dated `12/14/2026`
+- Operational source date: `12/15/2026`
+- OOS source: official Location Daily OOS Report dated `12/15/2026`
 - Trailer audit source: Trailer Audit Worksheet dated `12/8/2026`
 - Yard snapshot source: parking-lot and inbound-truck check dated `12/14/2026`.
 - Current inbound trucks: `MC847`, carrier `TOTAL`, trailer `173391`; and `TX809`, carrier `TOTAL`, trailer `403278`.
 - Ad hoc arrival: `TX811` from MEM is scheduled Wednesday `12/16/2026` at `1:30`; it is a Tuesday day-sort truck with volume due Wednesday.
 - Heavyweight PM-to-AM setup dated `12/10/2026`: `20N 403640`, `20S 403641`, `21N 402721` with spare `403285`, `21S drybed`, and `26 306375 / 710342`.
 - AM and PM-to-AM lower-dock plan effective Tuesday `12/15/2026`, confirmed by Mike on `12/14/2026`: `24N MSCA trucks`, `24S Postal truck`, `25N FLGA tractor truck`, and `25S Yuma truck`. Replacement staging doors for displaced HWT equipment and the Chandler drybed are pending. The PM-operations map covers the earlier shift.
-- Current OOS assets: `709471`, `707154`, `704710`, `709553`, `305973`, `705220`, `306226`, `305752`, `403283`, `711980`, `305200`, `305201`, `704790`, `304012`, and `306375`.
+- Current OOS assets: `709471`, `707154`, `704710`, `709553`, `305973`, `705220`, `306226`, `305752`, `403283`, `711980`, and `305201`.
+- `305200`, `704790`, `304012`, and `306375` returned to service because they are absent from the `12/15/2026` official OOS report. RT 936 remains assigned to `306375 / 710342` at Dr `26`.
 - `302633` returned to service because it is absent from the `12/14/2026` official OOS report.
 - `403286`, `304923`, `403285`, and `304926` returned to service because they are absent from the `12/10/2026` official OOS report.
 - A newer trailer-audit image was supplied but is explicitly deferred until a clearer copy is available. The published shared audit therefore remains the confirmed `12/8/2026` audit until clarified.
