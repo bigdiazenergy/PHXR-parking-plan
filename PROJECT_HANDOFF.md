@@ -30,7 +30,7 @@ Before final commit or publication, stop and ask for clarification whenever a su
 
 - Operational source date: `12/17/2026`
 - OOS source: official Location Daily OOS Report dated `12/17/2026`
-- Trailer audit source: Trailer Audit Worksheet dated `12/8/2026`
+- Trailer audit source: Trailer Audit Worksheet dated `12/17/2026`
 - Yard snapshot source: parking-lot and inbound-truck check dated `12/14/2026`.
 - Current inbound truck: `MC699`, carrier `TOTAL`, trailer `832093`.
 - Heavyweight PM-to-AM setup dated `12/10/2026`: `20N 403640`, `20S 403641` (now OOS), `21N 402721` with spare `403285`, `21S drybed`, and `26 306375 / 710342`.
@@ -42,9 +42,9 @@ Before final commit or publication, stop and ask for clarification whenever a su
 - `305200`, `704790`, `304012`, and `306375` returned to service because they are absent from the `12/15/2026` official OOS report. RT 936 remains assigned to `306375 / 710342` at Dr `26`.
 - `302633` returned to service because it is absent from the `12/14/2026` official OOS report.
 - `403286`, `304923`, `403285`, and `304926` returned to service because they are absent from the `12/10/2026` official OOS report.
-- The incomplete newer trailer-audit image and its partial clarifications are stale and must be ignored. The published shared audit remains the confirmed `12/8/2026` audit until Mike supplies a wholly new trailer audit.
+- The `12/17/2026` trailer audit replaces the previously published `12/8/2026` audit and is synchronized across all four audit tabs and Find My Spot.
 - The separate inbound-route alert is intentionally deferred because its source screenshot was unreadable.
-- The `12/8/2026` trailer audit assigns the first four straight trucks to Front Parking, has no `23N` entry, and places `557553` at `24N`.
+- The `12/17/2026` trailer audit places `403549` in Front Parking, `707660` between `10S` and `11N`, and trailers `402941` and `402721` together at `23S`.
 - Samantha Robertson's Wikiup/Vegas truck `305973` returned to service on the `12/17/2026` report. The route remains at Dr `19N` with the FedEx hardside rollerbed; the temporary `306375 / 305988` setup instruction is cleared.
 - Work-order values are not required when the asset number is legible and authoritative.
 
